@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-pitch-black text-neon-green font-mono overflow-hidden;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-glass backdrop-blur-md border border-glass-border rounded-xl shadow-[0_0_15px_rgba(57,255,20,0.1)];
+  }
+  
+  .terminal-text {
+    @apply text-neon-green drop-shadow-[0_0_5px_rgba(57,255,20,0.5)];
+  }
+
+  .alert-text {
+    @apply text-alert-red drop-shadow-[0_0_5px_rgba(255,0,60,0.5)];
+  }
+}
+
+/* Custom Scrollbar for feeds */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(5, 5, 5, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(57, 255, 20, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(57, 255, 20, 0.6);
+}
